@@ -12,4 +12,4 @@ A tiny sample project for practicing the GitHub pull request workflow.
 python greet.py
 ```
 
-This project is a great place to try openning your first pull request.
+This project is a great place to try opening your first pull request.
